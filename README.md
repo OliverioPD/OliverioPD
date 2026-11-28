@@ -17,7 +17,3 @@
 <div> 
   <a href = "mailto:consultas.pichardo@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
-  
- ---
-  
- <em><b>Me encanta aprender y enseñar a otros sobre las cosas que interiorizo.</b> :)</em>
