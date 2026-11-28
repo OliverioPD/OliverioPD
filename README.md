@@ -1,5 +1,4 @@
 <h1 align="center">¡Hola...! 👋 Soy Oliverio P.</h1>
-<p align="center"><em> --- </em></p>
 
 <div align="center">
   <a href="https://github.com/OliverioPD">
